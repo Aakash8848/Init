@@ -1,6 +1,24 @@
-@Init_HostAddress = http://localhost:5150
+@Init_HostAddress = https://localhost:44356
 
 GET {{Init_HostAddress}}/weatherforecast/
 Accept: application/json
+
+###
+
+POST {{Init_HostAddress}}/todoitems
+Content-Type: application/json
+{
+    "name": "aakash",
+    "isComplete": true
+}
+###
+
+POST {{Init_HostAddress}}/todoitems
+Content-Type: application/json
+
+{
+    "name": "aakash",
+    "isComplete": true
+}
 
 ###
